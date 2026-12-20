@@ -1,0 +1,306 @@
+{
+ "updated": "2026-12-20",
+ "note": "Auto-updated by .github/workflows/update-tax.yml. Brackets: [upper limit, rate], null = no limit.",
+ "years": {
+  "2026": {
+   "source": "IRS Rev. Proc. 2025-32 (https://www.irs.gov/pub/irs-drop/rp-25-32.pdf); SSA wage base; IRS 2026 COLA",
+   "standardDeduction": {
+    "single": 16100,
+    "married_joint": 32200,
+    "married_separate": 16100,
+    "head_household": 24150
+   },
+   "brackets": {
+    "single": [
+     [
+      12400,
+      0.1
+     ],
+     [
+      50400,
+      0.12
+     ],
+     [
+      105700,
+      0.22
+     ],
+     [
+      201775,
+      0.24
+     ],
+     [
+      256225,
+      0.32
+     ],
+     [
+      640600,
+      0.35
+     ],
+     [
+      null,
+      0.37
+     ]
+    ],
+    "married_joint": [
+     [
+      24800,
+      0.1
+     ],
+     [
+      100800,
+      0.12
+     ],
+     [
+      211400,
+      0.22
+     ],
+     [
+      403550,
+      0.24
+     ],
+     [
+      512450,
+      0.32
+     ],
+     [
+      768700,
+      0.35
+     ],
+     [
+      null,
+      0.37
+     ]
+    ],
+    "married_separate": [
+     [
+      12400,
+      0.1
+     ],
+     [
+      50400,
+      0.12
+     ],
+     [
+      105700,
+      0.22
+     ],
+     [
+      201775,
+      0.24
+     ],
+     [
+      256225,
+      0.32
+     ],
+     [
+      384350,
+      0.35
+     ],
+     [
+      null,
+      0.37
+     ]
+    ],
+    "head_household": [
+     [
+      17700,
+      0.1
+     ],
+     [
+      67450,
+      0.12
+     ],
+     [
+      105700,
+      0.22
+     ],
+     [
+      201750,
+      0.24
+     ],
+     [
+      256200,
+      0.32
+     ],
+     [
+      640600,
+      0.35
+     ],
+     [
+      null,
+      0.37
+     ]
+    ]
+   },
+   "fica": {
+    "socialSecurityRate": 0.062,
+    "socialSecurityWageBase": 184500,
+    "medicareRate": 0.0145,
+    "additionalMedicareRate": 0.009,
+    "additionalMedicareThreshold": {
+     "single": 200000,
+     "head_household": 200000,
+     "married_joint": 250000,
+     "married_separate": 125000
+    }
+   },
+   "limits": {
+    "k401": 24500,
+    "ira": 7500,
+    "hsaSelf": 4400,
+    "hsaFamily": 8750
+   },
+   "childTaxCredit": 2200
+  },
+  "2027": {
+   "source": "IRS Rev. Proc. 2026-35 (https://www.irs.gov/pub/irs-drop/rp-26-35.pdf, auto-imported 2026-12-20); SSA 2027 wage base $192,300; IRS Notice 2026-66 (401(k) $25,500); Rev. Proc. 2026-24 (HSA $4,500 / $9,000); IRA limit carried over from 2026 (not used by the game)",
+   "standardDeduction": {
+    "married_joint": 33200,
+    "head_household": 24925,
+    "single": 16600,
+    "married_separate": 16600
+   },
+   "brackets": {
+    "single": [
+     [
+      12800,
+      0.1
+     ],
+     [
+      52025,
+      0.12
+     ],
+     [
+      109125,
+      0.22
+     ],
+     [
+      208325,
+      0.24
+     ],
+     [
+      264550,
+      0.32
+     ],
+     [
+      661375,
+      0.35
+     ],
+     [
+      null,
+      0.37
+     ]
+    ],
+    "married_joint": [
+     [
+      25600,
+      0.1
+     ],
+     [
+      104050,
+      0.12
+     ],
+     [
+      218250,
+      0.22
+     ],
+     [
+      416650,
+      0.24
+     ],
+     [
+      529100,
+      0.32
+     ],
+     [
+      793650,
+      0.35
+     ],
+     [
+      null,
+      0.37
+     ]
+    ],
+    "married_separate": [
+     [
+      12800,
+      0.1
+     ],
+     [
+      52025,
+      0.12
+     ],
+     [
+      109125,
+      0.22
+     ],
+     [
+      208325,
+      0.24
+     ],
+     [
+      264550,
+      0.32
+     ],
+     [
+      396825,
+      0.35
+     ],
+     [
+      null,
+      0.37
+     ]
+    ],
+    "head_household": [
+     [
+      18250,
+      0.1
+     ],
+     [
+      69650,
+      0.12
+     ],
+     [
+      109100,
+      0.22
+     ],
+     [
+      208300,
+      0.24
+     ],
+     [
+      264550,
+      0.32
+     ],
+     [
+      661350,
+      0.35
+     ],
+     [
+      null,
+      0.37
+     ]
+    ]
+   },
+   "fica": {
+    "socialSecurityRate": 0.062,
+    "socialSecurityWageBase": 192300,
+    "medicareRate": 0.0145,
+    "additionalMedicareRate": 0.009,
+    "additionalMedicareThreshold": {
+     "single": 200000,
+     "head_household": 200000,
+     "married_joint": 250000,
+     "married_separate": 125000
+    }
+   },
+   "limits": {
+    "k401": 25500,
+    "ira": 7500,
+    "hsaSelf": 4500,
+    "hsaFamily": 9000
+   },
+   "childTaxCredit": 2300
+  }
+ }
+}
